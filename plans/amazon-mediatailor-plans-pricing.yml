@@ -2,6 +2,7 @@
 generated: '2026-10-28'
 method: searched
 source: https://aws.amazon.com/mediatailor/pricing/
+name: Amazon MediaTailor API Plans
 sources:
 - https://aws.amazon.com/mediatailor/pricing/
 provenance:
@@ -90,7 +91,7 @@ rate_limit_statements:
   ad insertions, there will be charges for the additional Ad Transcodes
 - A basic channel is limited to scheduling only video-on-demand (VOD) content
 x-canonical:
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   vocabulary: engine/economics/plans-canonical.yml
   models:
   - hybrid

@@ -5,12 +5,27 @@ artifacts:
   agentic-access/amazon-mediatailor-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-mediatailor-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   authentication/amazon-mediatailor-authentication.yml:
     method: derived
     evidence: declared in the artifact
   capabilities/amazon-mediatailor-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  changelog/amazon-mediatailor-changelog.yml:
+    method: searched
+    evidence: declared in the artifact
+  cli/amazon-mediatailor-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-mediatailor-alerts-resourcearn-api.opencollection.json:
     method: unknown
     evidence: no authorship recorded
@@ -71,6 +86,24 @@ artifacts:
   collections/amazon-mediatailor-tags-api.postman_collection.json:
     method: derived
     evidence: openapi/amazon-mediatailor-tags-api
+  conformance/amazon-mediatailor-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  conventions/amazon-mediatailor-conventions.yml:
+    method: searched
+    evidence: declared in the artifact
+  data-model/amazon-mediatailor-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-mediatailor-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-mediatailor-error-codes.yml:
+    method: searched
+    evidence: declared in the artifact
+  errors/amazon-mediatailor-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/mediatailor-api-access-configuration-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -533,13 +566,193 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-mediatailor-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
   integrations/amazon-mediatailor-integration-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  json-ld/amazon-mediatailor-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
   json-ld/amazon-mediatailor-mediatailor-api-context.jsonld:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-configure-logs-for-channel-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-configure-logs-for-channel-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-configure-logs-for-playback-configuration-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-configure-logs-for-playback-configuration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-channel-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-channel-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-live-source-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-live-source-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-prefetch-schedule-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-prefetch-schedule-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-program-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-source-location-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-source-location-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-vod-source-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-create-vod-source-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-delete-function-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-describe-channel-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-describe-live-source-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-describe-program-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-describe-source-location-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-describe-vod-source-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-get-function-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-get-playback-configuration-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-get-playback-configuration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-get-prefetch-schedule-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-get-prefetch-schedule-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-alerts-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-alerts-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-channels-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-functions-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-functions-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-live-sources-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-live-sources-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-playback-configurations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-playback-configurations-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-prefetch-schedules-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-prefetch-schedules-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-source-locations-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-source-locations-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-tags-for-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-tags-for-resource-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-vod-sources-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-list-vod-sources-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-put-function-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-put-function-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-put-playback-configuration-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-put-playback-configuration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-tag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-untag-resource-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-update-channel-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-update-channel-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-update-live-source-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-update-live-source-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-update-program-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-update-source-location-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-update-source-location-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-update-vod-source-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-mediatailor-update-vod-source-response-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/mediatailor-api-access-configuration-schema.json:
@@ -1457,7 +1670,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -1526,43 +1739,60 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-mediatailor-openapi-original.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  lifecycle/amazon-mediatailor-lifecycle.yml:
+    method: searched
+    evidence: declared in the artifact
+  llms/amazon-mediatailor-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-mediatailor-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-mediatailor-mcp.yml:
+    method: searched
+    evidence: declared in the artifact
   openapi/amazon-mediatailor-alerts-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-mediatailor-channel-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-mediatailor-channels-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-mediatailor-configure-logs-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-mediatailor-function-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
   openapi/amazon-mediatailor-playback-configuration-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-mediatailor-playback-configurations-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-mediatailor-prefetch-schedule-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-mediatailor-source-location-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-mediatailor-source-locations-api-openapi.yml:
-    method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    method: unknown
+    evidence: no authorship recorded
   openapi/amazon-mediatailor-tags-api-openapi.yml:
+    method: unknown
+    evidence: no authorship recorded
+  packages/amazon-mediatailor-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-mediatailor-patterns.yml:
     method: derived
-    evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+    evidence: declared in the artifact
   plans/amazon-mediatailor-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -1596,10 +1826,19 @@ artifacts:
   postman/amazon-mediatailor-tags-api.postman_collection.json:
     method: derived
     evidence: openapi/amazon-mediatailor-tags-api
+  privacy/amazon-mediatailor-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-mediatailor-rate-limits.yml:
+    method: searched
+    evidence: declared in the artifact
+  regulatory/amazon-mediatailor-regulatory-posture.yml:
+    method: unknown
+    evidence: no authorship recorded
+  rules/amazon-mediatailor-jsonschema-spectral-rules.yml:
     method: generated
     evidence: declared in the artifact
-  rules/amazon-mediatailor-jsonschema-spectral-rules.yml:
+  rules/amazon-mediatailor-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-mediatailor-spectral-rules.yml:
@@ -1614,12 +1853,43 @@ artifacts:
   security/amazon-mediatailor-vulnerability-disclosure.yml:
     method: searched
     evidence: declared in the artifact
+  skills/_index.yml:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-mediatailor-ad-insertion-setup.md:
+    method: generated
+    evidence: declared in the artifact
+  skills/amazon-mediatailor-channel-assembly.md:
+    method: generated
+    evidence: declared in the artifact
   sla/amazon-mediatailor-sla.yml:
     method: generated
     evidence: declared in the artifact
   smithy/mediatailor-2018-04-23.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/mediatailor/service/2018-04-23/mediatailor-2018-04-23.json
+      (sha256 ed388972f230, fetched 2026-11-11T21:12:54+00:00)
+  terms/amazon-mediatailor-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-mediatailor-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-mediatailor-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-mediatailor-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-mediatailor-aws-mcp-oauth-protected-resource.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-mediatailor-midway-auth-openid-configuration.json:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-mediatailor-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-mediatailor-well-known.yml:
     method: unknown
     evidence: no authorship recorded
